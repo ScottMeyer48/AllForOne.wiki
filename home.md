@@ -6,6 +6,7 @@ Welcome to the AllForOne wiki!
 - Pointer l'arborescence FancyTree vers CKEditor
 - Mettre le clic droit pour creer/supp/modif les répertoires et fichier (et si OK supprimer le tableau des boutons au dessus de FancyTree)
 - Mettre le drag et drop pour s'organiser facilement
+- Fixé le volet en haut pour quand on utilise l'ascenseur 
 
 ### ElFinder
 - Par rapport au document ouvert (on connait le chemin) comment organiser les documents qu'on insert ?
