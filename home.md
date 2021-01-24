@@ -17,6 +17,7 @@ Welcome to the AllForOne wiki!
 ### PHP
 - Faire les sessions
 - modifier `load_tree_folder.php` pour construire l'arbre avec l'user connecté et la team choisi
+- déplacer le fichier `load_tree_folder.php` dans le dossier `admin`
 
 ### CK Editor
 - Mettre le nom de l'image en commentaire ou autre pour avoir un lien entre CK et ElFinder
