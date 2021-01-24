@@ -32,6 +32,7 @@ Welcome to the AllForOne wiki!
 - Mettre le texte en variable pour la traduction 
 - traduire en anglais
 - CodeBox de CKE mettre en Consolas en gras et un taille de texte un peu plus petit
+- Faire des message box avec boutons pour les erreurs, les suppressions
 
 ### Sécurité
 - Vérifier tous les insert POST
