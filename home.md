@@ -9,6 +9,7 @@ Welcome to the AllForOne wiki!
 - Fixé le volet en haut pour quand on utilise l'ascenseur 
 - ~cacher la barre de l'ascenseur mais garder sa fonction~ 2021/01/24
 - Donner le choix de collapse ou pas de l'arbre à l'user
+- ~Empécher la création d'un sous-dossier à partir d'un fichier~ 2021/01/24
 
 ### ElFinder
 - Par rapport au document ouvert (on connait le chemin) comment organiser les documents qu'on insert ?
@@ -44,3 +45,4 @@ Welcome to the AllForOne wiki!
 
 ### réflexion
 - utiliser AJAX pour changer le contenu de CK Editor sans recharger la page (https://forum.alsacreations.com/topic-5-43949-1-Changer-le-contenu-dune-page-sans-la-recharger.html)
+- FancyTree voir `keyPathSeparator` pour récuperer le chemin au lieu de le mettre dans data-content lors de la construction de l'arbre en php ?
