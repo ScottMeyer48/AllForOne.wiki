@@ -26,7 +26,8 @@ Welcome to the AllForOne wiki!
 - Faire une page de login
 - Faire une page admin
 - Faire une page config user
-- redessiner l'épee en svg comme un trait dans un tableau en 3 parties pour que ça s'adapte en nombre de caracteres
+- ~redessiner l'épee en svg comme un trait dans un tableau en 3 parties pour que ça s'adapte en nombre de caracteres~
+    > non fait, j'ai préféré mettre le texte plus lisible avec un style CSS, aucun probléme avec la longeur du texte
 - Mettre le texte en variable pour la traduction 
 - traduire en anglais
 
