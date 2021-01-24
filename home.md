@@ -7,6 +7,7 @@ Welcome to the AllForOne wiki!
 - Mettre le clic droit pour creer/supp/modif les répertoires et fichier (et si OK supprimer le tableau des boutons au dessus de FancyTree)
 - Mettre le drag et drop pour s'organiser facilement
 - Fixé le volet en haut pour quand on utilise l'ascenseur 
+- cacher la barre de l'ascenseur mais garder sa fonction
 
 ### ElFinder
 - Par rapport au document ouvert (on connait le chemin) comment organiser les documents qu'on insert ?
