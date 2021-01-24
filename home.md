@@ -30,6 +30,7 @@ Welcome to the AllForOne wiki!
     > non fait, j'ai préféré mettre le texte plus lisible avec un style CSS, aucun probléme avec la longeur du texte
 - Mettre le texte en variable pour la traduction 
 - traduire en anglais
+- CodeBox de CKE mettre en Consolas en gras et un taille de texte un peu plus petit
 
 ### Sécurité
 - Vérifier tous les insert POST
