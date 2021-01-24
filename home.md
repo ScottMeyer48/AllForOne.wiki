@@ -8,6 +8,7 @@ Welcome to the AllForOne wiki!
 - Mettre le drag et drop pour s'organiser facilement
 - Fixé le volet en haut pour quand on utilise l'ascenseur 
 - ~cacher la barre de l'ascenseur mais garder sa fonction~ 2021/01/24
+- Donner le choix de collapse ou pas de l'arbre à l'user
 
 ### ElFinder
 - Par rapport au document ouvert (on connait le chemin) comment organiser les documents qu'on insert ?
