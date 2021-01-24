@@ -27,6 +27,8 @@ Welcome to the AllForOne wiki!
 - Faire une page admin
 - Faire une page config user
 - redessiner l'épee en svg comme un trait dans un tableau en 3 parties pour que ça s'adapte en nombre de caracteres
+- Mettre le texte en variable pour la traduction 
+- traduire en anglais
 
 ### Sécurité
 - Vérifier tous les insert POST
