@@ -35,6 +35,7 @@ Welcome to the AllForOne wiki!
 - traduire en anglais
 - CodeBox de CKE mettre en Consolas en gras et un taille de texte un peu plus petit
 - Faire des message box avec boutons pour les erreurs, les suppressions
+- refaire le code CSS avec la méthode SASS-SMACSS
 
 ### Sécurité
 - Vérifier tous les insert POST
