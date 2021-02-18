@@ -15,6 +15,7 @@ Welcome to the AllForOne wiki!
 - Par rapport au document ouvert (on connait le chemin) comment organiser les documents qu'on insert ?
 - Mettre des restrictions
 - voir pour le probleme de sauvegarde profil user (taille fenetre, langue)
+- mettre les liens des documents et images en https
 
 ### PHP
 - Faire les sessions
