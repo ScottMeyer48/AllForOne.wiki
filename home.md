@@ -3,6 +3,8 @@ Welcome to the AllForOne wiki!
 # Liste des choses à faire :
 
 ### FancyTree
+- Sélectionner une entrée par rapport à la variable `file_open`
+- Dans l'arbre sur un double-click (mettre dans `file_open`) le data-content. Reouvrir la page et injecter dans cke le fichier demandé
 - Pointer l'arborescence FancyTree vers CKEditor
 - Mettre le drag et drop pour s'organiser facilement
 - Donner le choix de collapse ou pas de l'arbre à l'user
