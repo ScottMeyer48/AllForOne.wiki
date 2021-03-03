@@ -50,3 +50,4 @@ Welcome to the AllForOne wiki!
 - utiliser AJAX pour changer le contenu de CK Editor sans recharger la page (https://forum.alsacreations.com/topic-5-43949-1-Changer-le-contenu-dune-page-sans-la-recharger.html)
 - FancyTree voir `keyPathSeparator` pour récuperer le chemin au lieu de le mettre dans data-content lors de la construction de l'arbre en php ?
 - CKEditor, voir si on met faire un tableau avec trier dynamique. Pour créer une bibliotheque par exemple.
+- remplacer les POST par les varaible session PHP
