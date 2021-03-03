@@ -4,12 +4,12 @@ Welcome to the AllForOne wiki!
 
 ### FancyTree
 - Pointer l'arborescence FancyTree vers CKEditor
-- Mettre le clic droit pour creer/supp/modif les répertoires et fichier (et si OK supprimer le tableau des boutons au dessus de FancyTree)
 - Mettre le drag et drop pour s'organiser facilement
-- Fixé le volet en haut pour quand on utilise l'ascenseur 
-- ~cacher la barre de l'ascenseur mais garder sa fonction~ 2021/01/24
 - Donner le choix de collapse ou pas de l'arbre à l'user
+- ~cacher la barre de l'ascenseur mais garder sa fonction~ 2021/01/24
 - ~Empécher la création d'un sous-dossier à partir d'un fichier~ 2021/01/24
+- ~Mettre le clic droit pour creer/supp/modif les répertoires et fichier (et si OK supprimer le tableau des boutons au dessus de FancyTree)~ 2021/03/21
+- ~Fixé le volet en haut pour quand on utilise l'ascenseur~ 2021/03/21
 
 ### ElFinder
 - Par rapport au document ouvert (on connait le chemin) comment organiser les documents qu'on insert ?
@@ -27,21 +27,22 @@ Welcome to the AllForOne wiki!
 - Mettre le nom de l'image en commentaire ou autre pour avoir un lien entre CK et ElFinder
 
 ### JS/CSS/HTML
-- Faire une page de login
-- Faire une page admin
-- Faire une page config user
-- ~redessiner l'épee en svg comme un trait dans un tableau en 3 parties pour que ça s'adapte en nombre de caracteres~
-    > non fait, j'ai préféré mettre le texte plus lisible avec un style CSS, aucun probléme avec la longeur du texte
+- Faire une page de login - fait à 80 %
+- Faire une page admin - initialisé
+- Faire une page config user - non fait
 - Mettre le texte en variable pour la traduction 
 - traduire en anglais
 - CodeBox de CKE mettre en Consolas en gras et un taille de texte un peu plus petit
 - Faire des message box avec boutons pour les erreurs, les suppressions
-- refaire le code CSS avec la méthode SASS-SMACSS
+- ~refaire le code CSS avec la méthode SASS-SMACSS~ 2021/03/21
+    > Abandoné, trop complexe pour ce petit projet 
+- ~redessiner l'épee en svg comme un trait dans un tableau en 3 parties pour que ça s'adapte en nombre de caracteres~ 2021/01/24
+    > non fait, j'ai préféré mettre le texte plus lisible avec un style CSS, aucun probléme avec la longeur du texte
 
 ### Sécurité
 - Vérifier tous les insert POST
 - Crypter les fichiers sur le serveur
-- controler que je sois bien en HTTPS
+- controler que je sois bien en HTTPS (elFinder)
 - sniffer le traffic de mon site pour contrôle
 - Etre vigilant sur les requetes JS 
 
