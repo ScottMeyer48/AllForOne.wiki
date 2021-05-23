@@ -3,6 +3,7 @@ Welcome to the AllForOne wiki!
 # Liste des choses à faire :
 
 ### FancyTree
+- Sur ouverture d'un document être directement en edition uniquement pour la section personnel
 - Sauver le dernier fichier ouvert dans fancytree pour le réouvrir dans la prochaine session + voir pour ouvrir l'arborescence de ce dossier
 - Mettre le drag et drop pour s'organiser facilement déplacer les fichiers et dossiers
 - Donner le choix de collapse ou pas de l'arbre à l'user
