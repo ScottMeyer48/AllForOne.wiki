@@ -45,10 +45,11 @@ Welcome to the AllForOne wiki!
 
 ### Sécurité
 - Vérifier tous les insert POST
+- Mettre cookie secure dans php.ini et mettre les connections en ssl
 - Crypter les fichiers sur le serveur
-- controler que je sois bien en HTTPS (elFinder)
 - sniffer le traffic de mon site pour contrôle
 - Etre vigilant sur les requetes JS 
+- ~controler que je sois bien en HTTPS (elFinder)~ 2021/05/21
 
 ### réflexion
 - utiliser AJAX pour changer le contenu de CK Editor sans recharger la page (https://forum.alsacreations.com/topic-5-43949-1-Changer-le-contenu-dune-page-sans-la-recharger.html)
