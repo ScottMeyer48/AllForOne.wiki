@@ -7,7 +7,6 @@ Welcome to the AllForOne wiki!
 - Sauver le dernier fichier ouvert dans fancytree pour le réouvrir dans la prochaine session + voir pour ouvrir l'arborescence de ce dossier
 - Mettre le drag et drop pour s'organiser facilement déplacer les fichiers et dossiers
 - Donner le choix de collapse ou pas de l'arbre à l'user
-
 - ~Faire correspondre les fichiers/Dossiers avec leurs création sur le serveur~ 2021/07/16
 - ~Créer un menu contextuel selon le node choisi~ 2021/07/16
 - ~Sur double-clic sur un node ouvrir le fichier correspond et le charger dans CK Editor~ 2021/07/16
@@ -23,7 +22,6 @@ Welcome to the AllForOne wiki!
 - Par rapport au document ouvert (on connait le chemin) comment organiser les documents qu'on insert ?
 - Mettre des restrictions
 - voir pour le probleme de sauvegarde profil user (taille fenetre, langue)
-
 - ~mettre les liens des documents et images en https~ 2021/05/23
 
 ### PHP
@@ -44,7 +42,6 @@ Welcome to the AllForOne wiki!
 - traduire en anglais
 - CodeBox de CKE mettre en Consolas en gras et un taille de texte un peu plus petit
 - Faire des message box avec boutons pour les erreurs, les suppressions
-
 - ~utilisation de Lite pour gérer les fichiers de configuration. Sers à stocker les paramétres du site, les utilisateurs et des traductions~ 2021/07/16
 - ~refaire le code CSS avec la méthode SASS-SMACSS~ 2021/03/21
     > Abandoné, trop complexe pour ce petit projet 
@@ -57,7 +54,6 @@ Welcome to the AllForOne wiki!
 - Crypter les fichiers sur le serveur
 - sniffer le traffic de mon site pour contrôle
 - Etre vigilant sur les requetes JS 
-
 - ~controler que je sois bien en HTTPS (elFinder)~ 2021/05/21
 
 ### réflexion
