@@ -35,6 +35,7 @@ Welcome to the AllForOne wiki!
 - Mettre le nom de l'image en commentaire ou autre pour avoir un lien entre CK et ElFinder
 
 ### JS/CSS/HTML
+- Mettre en bouton visible en permanence "enregistré"(disabled/Enable) et "status" (Read/write)
 - Faire une page de login - fait à 80 %
 - Faire une page admin - initialisé
 - Faire une page config user - non fait
@@ -53,11 +54,10 @@ Welcome to the AllForOne wiki!
 - Mettre cookie secure dans php.ini et mettre les connections en ssl
 - Crypter les fichiers sur le serveur
 - sniffer le traffic de mon site pour contrôle
-- Etre vigilant sur les requetes JS 
+- revoir pour contrôle les requetes JS 
 - ~controler que je sois bien en HTTPS (elFinder)~ 2021/05/21
 
 ### réflexion
-- utiliser AJAX pour changer le contenu de CK Editor sans recharger la page (https://forum.alsacreations.com/topic-5-43949-1-Changer-le-contenu-dune-page-sans-la-recharger.html)
-- FancyTree voir `keyPathSeparator` pour récuperer le chemin au lieu de le mettre dans data-content lors de la construction de l'arbre en php ?
 - CKEditor, voir si on met faire un tableau avec trier dynamique. Pour créer une bibliotheque par exemple.
-- remplacer les POST par les varaible session PHP
+- ~utiliser AJAX pour changer le contenu de CK Editor sans recharger la page~ (https://forum.alsacreations.com/topic-5-43949-1-Changer-le-contenu-dune-page-sans-la-recharger.html) 2021/07/16
+- ~FancyTree voir `keyPathSeparator` pour récuperer le chemin au lieu de le mettre dans data-content lors de la construction de l'arbre en php ?~ fait
